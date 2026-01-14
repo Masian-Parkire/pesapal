@@ -1,0 +1,104 @@
+{
+  "todos": {
+    "schema": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "isPrimary": true
+        },
+        {
+          "name": "task",
+          "type": "STRING"
+        },
+        {
+          "name": "completed",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "_id": "8dguxui10",
+        "id": 83939,
+        "task": "Wash",
+        "completed": true
+      },
+      {
+        "_id": "3t6175jvg",
+        "id": 69405,
+        "task": "cry",
+        "completed": false
+      },
+      {
+        "_id": "x51dcel2u",
+        "id": 79947,
+        "task": "sing",
+        "completed": false
+      }
+    ]
+  },
+  "employees": {
+    "schema": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "isPrimary": true,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "salary",
+          "type": "INT",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        }
+      ]
+    },
+    "rows": []
+  },
+  "shopping": {
+    "schema": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "isPrimary": true,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "item",
+          "type": "STRING",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "quantity",
+          "type": "INT",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        }
+      ]
+    },
+    "rows": [
+      {
+        "_id": "0vcf8s5re",
+        "id": 1,
+        "item": "Apples",
+        "quantity": 5
+      }
+    ]
+  }
+}

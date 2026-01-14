@@ -1,0 +1,81 @@
+{
+  "users": {
+    "schema": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "isPrimary": true,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        }
+      ]
+    },
+    "rows": [
+      {
+        "_id": "4l6712lrg",
+        "id": 1,
+        "name": "Alice"
+      },
+      {
+        "_id": "dtvmp7af0",
+        "id": 2,
+        "name": "Bob"
+      }
+    ]
+  },
+  "posts": {
+    "schema": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "isPrimary": true,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "user_id",
+          "type": "INT",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        },
+        {
+          "name": "title",
+          "type": "STRING",
+          "isPrimary": false,
+          "isUnique": false,
+          "isNullable": false
+        }
+      ]
+    },
+    "rows": [
+      {
+        "_id": "zjwymya89",
+        "id": 101,
+        "user_id": 1,
+        "title": "Alice First Post"
+      },
+      {
+        "_id": "wmoqd69m5",
+        "id": 102,
+        "user_id": 1,
+        "title": "Alice Second Post"
+      },
+      {
+        "_id": "viml3wdbs",
+        "id": 103,
+        "user_id": 2,
+        "title": "Bob Post"
+      }
+    ]
+  }
+}
